@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+/* Colores de Arqueo (los mismos de la app) */
+@theme inline {
+  --color-crema: #FBF7EC;      /* fondo */
+  --color-crema-2: #F3ECDC;    /* fondo de secciones alternas */
+  --color-azul: #1B2A4E;       /* marca: títulos, botones, footer */
+  --color-azul-2: #2A3D6B;     /* hover de botones */
+  --color-marca: #1F5FD1;      /* azul del logo (detalles) */
+  --color-salvia: #66728F;     /* texto suave (solo textos grandes o sobre blanco) */
+  --color-texto: #2B3550;      /* texto normal */
+  --color-texto-2: #4F5B78;    /* texto secundario */
+  --color-terracota: #C68A5B;  /* acento (íconos, bordes) */
+  --color-terracota-osc: #8E5530; /* acento para textos chicos */
+  --color-inactivo: #A4ABBA;
+  --color-borde: #E8E0CE;
+  --color-verde: #1F7A4A;
+  --color-verde-fondo: #E7F6EE;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px; /* que la barra fija no tape los títulos */
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+body {
+  background-color: #FBF7EC;
+  color: #2B3550;
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Foco visible para quien navega con teclado */
+:focus-visible {
+  outline: 3px solid #1F5FD1;
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+/* Animación de la maqueta del celular (se apaga con "reducir movimiento") */
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+.aparece { opacity: 0; animation: aparecer 0.5s ease-out forwards; }
+.aparece-1 { animation-delay: 0.2s; }
+.aparece-2 { animation-delay: 0.9s; }
+.aparece-3 { animation-delay: 1.6s; }
+.aparece-4 { animation-delay: 2.2s; }
+@media (prefers-reduced-motion: reduce) {
+  .aparece { opacity: 1; }
+}
