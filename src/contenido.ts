@@ -65,7 +65,6 @@ export const PLANES: Plan[] = [
     nombre: 'Smart',
     precio: 29990,
     lema: 'Registra en un mensaje',
-    destacado: true,
     incluye: [
       'Todo lo de Start',
       'Registra ventas, compras e inventario con un mensaje: escribe, dicta o manda una foto',
@@ -81,6 +80,7 @@ export const PLANES: Plan[] = [
     nombre: 'Master',
     precio: 39990,
     lema: 'Tu asesor de negocio',
+    destacado: true,
     incluye: [
       'Todo lo de Smart',
       'Cuánto te deja cada producto y cada vendedor',
