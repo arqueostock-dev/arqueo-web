@@ -94,7 +94,7 @@ export default function Inicio() {
                 </a>
               </div>
               <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-[16px] font-medium text-texto">
-                {['Plan gratis', 'Funciona en el celular', 'Tus números son solo tuyos'].map((t) => (
+                {['14 días de Master gratis', 'Funciona en el celular', 'Tus números son solo tuyos'].map((t) => (
                   <li key={t} className="flex items-center gap-2">
                     <span className="w-2 h-2 rounded-full bg-terracota" aria-hidden /> {t}
                   </li>
@@ -223,12 +223,12 @@ export default function Inicio() {
         <section id="planes" className={`${seccion} bg-crema`}>
           <div className={ancho}>
             <h2 className={h2}>Empieza gratis. Crece cuando quieras.</h2>
-            <p className={bajada}>Todos los planes incluyen inventario y registro de ventas. Cambia de plan cuando quieras.</p>
+            <p className={bajada}>Al crear tu cuenta tienes 14 días de Master gratis, con todo incluido. Después eliges: contratas un plan o sigues gratis con Start.</p>
             <div className="mt-12">
               <Planes />
             </div>
             <p className="mt-8 text-center text-[17px] text-texto">
-              Para contratar Smart o Master, crea tu cuenta gratis y{' '}
+              Para contratar Smart o Master, crea tu cuenta y{' '}
               <a href="#contacto" className="font-semibold text-azul underline underline-offset-4">
                 escríbenos
               </a>

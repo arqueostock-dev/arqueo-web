@@ -123,7 +123,7 @@ export const EQUIPO = [
 export const PREGUNTAS = [
   {
     p: '¿De verdad es gratis?',
-    r: 'Sí. El plan Start es gratis para ordenar tu inventario y registrar tus ventas. Pagas solo si quieres registrar con un mensaje y recibir análisis.',
+    r: 'Sí. Al crear tu cuenta tienes 14 días de Master gratis, con todo incluido y sin tarjeta de crédito. Después contratas el plan que quieras o sigues gratis con Start, que sirve para ordenar tu inventario y registrar tus ventas.',
   },
   {
     p: '¿Necesito saber de computación?',
