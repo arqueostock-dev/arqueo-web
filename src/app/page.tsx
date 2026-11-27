@@ -22,7 +22,7 @@ import {
   PackageX,
   Calculator,
   Sparkles,
-  AtSign,
+  Camera,
 } from 'lucide-react'
 import Navegacion from '@/components/Navegacion'
 import Celular from '@/components/Celular'
@@ -306,7 +306,7 @@ export default function Inicio() {
                       externo
                       className="inline-flex items-center gap-3 min-h-11 font-semibold text-azul hover:underline"
                     >
-                      <AtSign size={22} aria-hidden /> @{CONTACTO.instagram}
+                      <Camera size={22} aria-hidden /> Instagram
                     </Enlace>
                   </li>
                 )}
