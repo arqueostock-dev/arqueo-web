@@ -115,9 +115,9 @@ export const precioTexto = (n: number) => (n === 0 ? 'Gratis' : MOSTRAR_PRECIOS 
 // Si "foto" o "linkedin" están vacíos, se muestran las iniciales / no se muestra el link.
 // Fotos en public/equipo/ (cuadradas, fondo blanco). Si "foto" está vacío, se muestran las iniciales.
 export const EQUIPO = [
-  { nombre: 'Constanza Álvarez', rol: 'Terreno y alianzas', foto: 'constanza-alvarez.jpg', linkedin: '' },
-  { nombre: 'Diego Carreño', rol: 'Metodología y experiencia de usuario', foto: 'diego-carreno.jpg', linkedin: '' },
-  { nombre: 'José Ignacio Muñoz', rol: 'Tecnología y producto', foto: 'jose-ignacio-munoz.jpg', linkedin: '' },
+  { nombre: 'Constanza Álvarez', rol: 'CEO & Co-Founder', foto: 'constanza-alvarez.jpg', linkedin: '' },
+  { nombre: 'José Ignacio Muñoz', rol: 'CTO & Co-Founder', foto: 'jose-ignacio-munoz.jpg', linkedin: '' },
+  { nombre: 'Diego Carreño', rol: 'CPO & Co-Founder', foto: 'diego-carreno.jpg', linkedin: '' },
 ]
 
 // ---------- Quiénes somos: por qué hacemos Arqueo ----------
