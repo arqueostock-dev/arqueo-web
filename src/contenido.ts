@@ -113,11 +113,35 @@ export const precioTexto = (n: number) => (n === 0 ? 'Gratis' : MOSTRAR_PRECIOS 
 // ---------- Equipo ----------
 // Fotos: poner el archivo en public/equipo/ (ej. public/equipo/constanza.jpg) y escribir su nombre en "foto".
 // Si "foto" o "linkedin" están vacíos, se muestran las iniciales / no se muestra el link.
+// Fotos en public/equipo/ (cuadradas, fondo blanco). Si "foto" está vacío, se muestran las iniciales.
 export const EQUIPO = [
-  { nombre: 'Constanza Álvarez', rol: 'Terreno y alianzas', foto: '', linkedin: '' },
-  { nombre: 'Diego Carreño', rol: 'Metodología y experiencia de usuario', foto: '', linkedin: '' },
-  { nombre: 'José Ignacio Muñoz', rol: 'Tecnología y producto', foto: '', linkedin: '' },
+  { nombre: 'Constanza Álvarez', rol: 'Terreno y alianzas', foto: 'constanza-alvarez.jpg', linkedin: '' },
+  { nombre: 'Diego Carreño', rol: 'Metodología y experiencia de usuario', foto: 'diego-carreno.jpg', linkedin: '' },
+  { nombre: 'José Ignacio Muñoz', rol: 'Tecnología y producto', foto: 'jose-ignacio-munoz.jpg', linkedin: '' },
 ]
+
+// ---------- Quiénes somos: por qué hacemos Arqueo ----------
+export const NOSOTROS = {
+  titulo: 'Queremos sacarle los dolores de cabeza al que emprende',
+  bajada:
+    'Arqueo nació en el Magíster en Innovación y Emprendimiento de la Universidad Adolfo Ibáñez, después de conversar con decenas de comerciantes en Santiago. En cada conversación escuchamos lo mismo: el día se va entre atender, reponer, anotar en el cuaderno y sacar cuentas a fin de mes, y aun así cuesta saber si el negocio está ganando. Por eso lo construimos junto a tiendas reales que lo usan todos los días.',
+  ideas: [
+    {
+      t: 'Menos cuentas, más tranquilidad',
+      d: 'Que no tengas que adivinar cuánto vendiste, cuánto te queda ni cuánto ganaste. Arqueo hace las cuentas por ti y te las muestra en simple.',
+    },
+    {
+      t: 'Hecho para cualquiera',
+      d: 'Si sabes mandar un WhatsApp, sabes usar Arqueo. Nada de planillas eternas ni sistemas complicados: escribes como hablas y listo.',
+    },
+    {
+      t: 'Tu tiempo, para tu negocio',
+      d: 'Menos tiempo anotando y más tiempo para atender a tus clientes, crear tus productos y pensar en cómo crecer.',
+    },
+  ],
+  porQue:
+    'Creemos que los emprendedores y las pequeñas tiendas mueven al país, y que merecen herramientas tan buenas como las de una gran empresa, pero hechas a su medida: simples, cercanas y a un precio justo. Arqueo no quiere ser un sistema más. Queremos ser ese ayudante que ordena tu negocio para que tú te dediques a lo que te apasiona.',
+}
 
 // ---------- Preguntas frecuentes ----------
 export const PREGUNTAS = [

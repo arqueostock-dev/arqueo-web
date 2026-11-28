@@ -30,7 +30,7 @@ import Planes from '@/components/Planes'
 import Formulario from '@/components/Formulario'
 import Enlace from '@/components/Enlace'
 import { boton } from '@/estilos'
-import { CONTACTO, EQUIPO, LINKS, MOSTRAR_TESTIMONIO, PREGUNTAS, TESTIMONIO } from '@/contenido'
+import { CONTACTO, EQUIPO, LINKS, MOSTRAR_TESTIMONIO, NOSOTROS, PREGUNTAS, TESTIMONIO } from '@/contenido'
 
 const ancho = 'max-w-6xl mx-auto px-4'
 const seccion = 'py-16 sm:py-24'
@@ -240,18 +240,25 @@ export default function Inicio() {
         {/* ---------- 8. Quiénes somos ---------- */}
         <section id="nosotros" className={`${seccion} bg-white`}>
           <div className={ancho}>
-            <h2 className={h2}>Un equipo que fue a terreno</h2>
-            <p className={bajada}>
-              Arqueo nació en el Magíster en Innovación y Emprendimiento de la Universidad Adolfo Ibáñez, después de conversar con decenas de
-              comerciantes en Santiago. Lo construimos junto a tiendas reales que lo usan todos los días.
-            </p>
+            <h2 className={h2}>{NOSOTROS.titulo}</h2>
+            <p className={bajada}>{NOSOTROS.bajada}</p>
             <ul className="mt-10 grid gap-4 sm:grid-cols-3">
+              {NOSOTROS.ideas.map((i) => (
+                <li key={i.t} className="rounded-3xl bg-crema border border-borde p-6">
+                  <h3 className="text-[20px] font-bold text-azul">{i.t}</h3>
+                  <p className="mt-2 text-[17px] text-texto-2">{i.d}</p>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-10 text-[19px] sm:text-[21px] font-semibold text-azul max-w-3xl">{NOSOTROS.porQue}</p>
+            <h3 className="mt-14 text-[26px] font-extrabold text-azul">El equipo</h3>
+            <ul className="mt-6 grid gap-4 sm:grid-cols-3">
               {EQUIPO.map((p) => (
                 <li key={p.nombre} className="rounded-3xl bg-crema border border-borde p-6 text-center">
                   {p.foto ? (
-                    <Image src={`/equipo/${p.foto}`} alt={`Foto de ${p.nombre}`} width={112} height={112} className="mx-auto w-28 h-28 rounded-full object-cover" />
+                    <Image src={`/equipo/${p.foto}`} alt={`Foto de ${p.nombre}`} width={176} height={176} className="mx-auto w-44 h-44 rounded-full object-cover bg-white border border-borde" />
                   ) : (
-                    <span className="mx-auto flex w-28 h-28 items-center justify-center rounded-full bg-white border border-borde text-[34px] font-extrabold text-azul" aria-hidden>
+                    <span className="mx-auto flex w-44 h-44 items-center justify-center rounded-full bg-white border border-borde text-[44px] font-extrabold text-azul" aria-hidden>
                       {iniciales(p.nombre)}
                     </span>
                   )}
