@@ -34,6 +34,16 @@ export const MOSTRAR_PRECIOS = true
  * false = los botones llevan al formulario de contacto y el equipo manda el link de pago.
  */
 export const PAGOS_EN_LINEA = false
+
+/**
+ * Links de pago de Mercado Pago (suscripción mensual, uno por plan).
+ * Con link: el botón "Quiero Smart/Master" abre Mercado Pago.
+ * Vacío: el botón lleva al formulario de contacto.
+ */
+export const LINKS_PAGO: Partial<Record<PlanId, string>> = {
+  smart: '', // Smart  · $29.990 al mes
+  master: '', // Master · $39.990 al mes
+}
 /** Mostrar el testimonio SOLO cuando sea real y con permiso de la tienda */
 export const MOSTRAR_TESTIMONIO = false
 export const TESTIMONIO = {
