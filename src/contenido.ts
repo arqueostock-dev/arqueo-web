@@ -28,6 +28,12 @@ export const CONTACTO = {
 // ---------- Interruptores ----------
 /** true = se muestran los precios · false = dice "Consúltanos" (Start siempre dice "Gratis") */
 export const MOSTRAR_PRECIOS = true
+/**
+ * true = ya se cobra con Mercado Pago dentro de la app (MP_ACCESS_TOKEN puesto en Vercel de la app).
+ * Los botones de Smart y Master llevan a la app (Menú → Mi plan) para pagar ahí.
+ * false = los botones llevan al formulario de contacto y el equipo manda el link de pago.
+ */
+export const PAGOS_EN_LINEA = false
 /** Mostrar el testimonio SOLO cuando sea real y con permiso de la tienda */
 export const MOSTRAR_TESTIMONIO = false
 export const TESTIMONIO = {
@@ -168,7 +174,15 @@ export const PREGUNTAS = [
   },
   {
     p: '¿Cómo contrato Smart o Master?',
-    r: 'Crea tu cuenta gratis y escríbenos por correo, por Instagram o en el formulario de esta página. Te ayudamos a activarlo.',
+    r: PAGOS_EN_LINEA
+      ? 'Crea tu cuenta gratis y, cuando quieras, paga desde la app (Menú → Mi plan) con Mercado Pago. Tu plan se activa al tiro.'
+      : 'Crea tu cuenta gratis y escríbenos por correo, por Instagram o en el formulario de esta página. Te mandamos el link de pago y activamos tu plan.',
   },
-  { p: '¿Puedo cambiar de plan?', r: 'Sí, cuando quieras. Escríbenos y lo cambiamos. Tus datos se mantienen.' },
+  {
+    p: '¿Cómo se paga? ¿Hay contrato?',
+    r: PAGOS_EN_LINEA
+      ? 'No hay contrato: pagas por mes. El mes parte el día en que pagas. Puedes pagar mes a mes (3 días antes de que se acabe te avisamos para que vuelvas a pagar) o dejar el pago automático con Mercado Pago, que cancelas cuando quieras. Si no pagas, tu cuenta pasa sola a Start (gratis) y no pierdes tus datos.'
+      : 'No hay contrato: pagas por mes. El mes parte el día en que pagas, y 3 días antes de que se acabe te avisamos para que vuelvas a pagar. Si no pagas, tu cuenta pasa sola a Start (gratis) y no pierdes tus datos.',
+  },
+  { p: '¿Puedo cambiar de plan?', r: 'Sí, cuando quieras. Tus datos se mantienen.' },
 ]

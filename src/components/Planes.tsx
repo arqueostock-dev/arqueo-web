@@ -3,7 +3,7 @@
 // Tarjetas de planes + tabla de comparación (sale todo de src/contenido.ts)
 import { useState } from 'react'
 import { Check, Minus, ChevronDown } from 'lucide-react'
-import { COMPARACION, LINKS, PLANES, PlanId, precioTexto } from '@/contenido'
+import { COMPARACION, LINKS, PAGOS_EN_LINEA, PLANES, PlanId, precioTexto } from '@/contenido'
 import Enlace from './Enlace'
 import { boton } from '@/estilos'
 
@@ -46,6 +46,16 @@ export default function Planes() {
                 <Enlace evento="Empieza gratis" datos={{ lugar: 'planes' }} href={LINKS.registro} className={boton.relleno + ' w-full'}>
                   Empieza gratis
                 </Enlace>
+              ) : PAGOS_EN_LINEA ? (
+                // Se paga en la app (Mi plan) con Mercado Pago: un mes o automático cada mes
+                <Enlace
+                  evento="Quiero este plan"
+                  datos={{ plan: p.nombre, lugar: 'app' }}
+                  href={`${LINKS.app}/mi-plan`}
+                  className={(p.destacado ? boton.relleno : boton.borde) + ' w-full'}
+                >
+                  Quiero {p.nombre}
+                </Enlace>
               ) : (
                 <Enlace
                   evento="Quiero este plan"
@@ -57,6 +67,7 @@ export default function Planes() {
                   Quiero {p.nombre}
                 </Enlace>
               )}
+              {p.precio > 0 && <p className="mt-2 text-center text-[15px] text-texto-2">Pago mensual, sin contrato. El mes parte el día que pagas.</p>}
             </div>
           </article>
         ))}

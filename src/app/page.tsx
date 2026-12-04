@@ -30,7 +30,7 @@ import Planes from '@/components/Planes'
 import Formulario from '@/components/Formulario'
 import Enlace from '@/components/Enlace'
 import { boton } from '@/estilos'
-import { CONTACTO, EQUIPO, LINKS, MOSTRAR_TESTIMONIO, NOSOTROS, PREGUNTAS, TESTIMONIO } from '@/contenido'
+import { CONTACTO, EQUIPO, LINKS, MOSTRAR_TESTIMONIO, NOSOTROS, PREGUNTAS, TESTIMONIO, PAGOS_EN_LINEA } from '@/contenido'
 
 const ancho = 'max-w-6xl mx-auto px-4'
 const seccion = 'py-16 sm:py-24'
@@ -228,11 +228,19 @@ export default function Inicio() {
               <Planes />
             </div>
             <p className="mt-8 text-center text-[17px] text-texto">
-              Para contratar Smart o Master, crea tu cuenta y{' '}
-              <a href="#contacto" className="font-semibold text-azul underline underline-offset-4">
-                escríbenos
-              </a>
-              . Te ayudamos a activarlo.
+              {PAGOS_EN_LINEA ? (
+                <>Para contratar Smart o Master, crea tu cuenta y paga desde la app (Menú → Mi plan) con Mercado Pago: un mes, o automático cada mes.</>
+              ) : (
+                <>
+                  Para contratar Smart o Master, crea tu cuenta y{' '}
+                  <a href="#contacto" className="font-semibold text-azul underline underline-offset-4">
+                    escríbenos
+                  </a>
+                  . Te mandamos el link de pago y activamos tu plan.
+                </>
+              )}{' '}
+              Se paga por mes: el mes parte el día en que pagas y te avisamos 3 días antes de que se acabe. Si no renuevas, pasas a Start (gratis)
+              sin perder tus datos.
             </p>
           </div>
         </section>
