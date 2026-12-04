@@ -41,8 +41,8 @@ export const PAGOS_EN_LINEA = false
  * Vacío: el botón lleva al formulario de contacto.
  */
 export const LINKS_PAGO: Partial<Record<PlanId, string>> = {
-  smart: '', // Smart  · $29.990 al mes
-  master: '', // Master · $39.990 al mes
+  smart: 'https://mpago.la/1kaKe6p', // Smart  · $29.990 al mes
+  master: 'https://mpago.la/2gBTZZq', // Master · $39.990 al mes
 }
 /** Mostrar el testimonio SOLO cuando sea real y con permiso de la tienda */
 export const MOSTRAR_TESTIMONIO = false
