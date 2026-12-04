@@ -163,7 +163,7 @@ export const NOSOTROS = {
 export const PREGUNTAS = [
   {
     p: '¿De verdad es gratis?',
-    r: 'Sí. Al crear tu cuenta tienes 14 días de Master gratis, con todo incluido y sin tarjeta de crédito. Después contratas el plan que quieras o sigues gratis con Start, que sirve para ordenar tu inventario y registrar tus ventas.',
+    r: 'Start es gratis para siempre y sirve para ordenar tu inventario y registrar tus ventas. Smart y Master los activas con tu tarjeta en Mercado Pago: los primeros 14 días son gratis y, si cancelas antes, no se te cobra nada.',
   },
   {
     p: '¿Necesito saber de computación?',
@@ -184,9 +184,7 @@ export const PREGUNTAS = [
   },
   {
     p: '¿Cómo contrato Smart o Master?',
-    r: PAGOS_EN_LINEA
-      ? 'Crea tu cuenta gratis y, cuando quieras, paga desde la app (Menú → Mi plan) con Mercado Pago. Tu plan se activa al tiro.'
-      : 'Crea tu cuenta gratis y escríbenos por correo, por Instagram o en el formulario de esta página. Te mandamos el link de pago y activamos tu plan.',
+    r: 'Toca "Quiero Smart" o "Quiero Master" en esta página: lo activas en Mercado Pago con tu tarjeta (los primeros 14 días son gratis) y después creas tu cuenta en Arqueo con el mismo correo con el que pagaste. Tu plan se activa solo. Si tienes algún problema, escríbenos por WhatsApp.',
   },
   {
     p: '¿Cómo se paga? ¿Hay contrato?',
