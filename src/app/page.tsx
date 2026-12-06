@@ -23,6 +23,7 @@ import {
   Calculator,
   Sparkles,
   Camera,
+  MessageCircle,
 } from 'lucide-react'
 import Navegacion from '@/components/Navegacion'
 import Celular from '@/components/Celular'
@@ -30,7 +31,7 @@ import Planes from '@/components/Planes'
 import Formulario from '@/components/Formulario'
 import Enlace from '@/components/Enlace'
 import { boton } from '@/estilos'
-import { CONTACTO, EQUIPO, LINKS, MOSTRAR_TESTIMONIO, NOSOTROS, PREGUNTAS, TESTIMONIO, PAGOS_EN_LINEA } from '@/contenido'
+import { CONTACTO, EQUIPO, LINKS, MOSTRAR_TESTIMONIO, NOSOTROS, PREGUNTAS, TESTIMONIO, PAGOS_EN_LINEA, whatsappEquipo } from '@/contenido'
 
 const ancho = 'max-w-6xl mx-auto px-4'
 const seccion = 'py-16 sm:py-24'
@@ -295,6 +296,19 @@ export default function Inicio() {
                     <ChevronDown size={22} className="shrink-0 transition-transform group-open:rotate-180" aria-hidden />
                   </summary>
                   <p className="px-5 pb-5 text-[17px] text-texto">{q.r}</p>
+                  {'whatsapp' in q && q.whatsapp && (
+                    <div className="px-5 pb-5 -mt-2">
+                      <Enlace
+                        evento="WhatsApp"
+                        datos={{ lugar: 'preguntas' }}
+                        href={whatsappEquipo(q.whatsapp)}
+                        externo
+                        className="inline-flex items-center gap-2 min-h-11 font-semibold text-azul underline"
+                      >
+                        <MessageCircle size={20} aria-hidden /> Escríbenos por WhatsApp
+                      </Enlace>
+                    </div>
+                  )}
                 </details>
               ))}
             </div>
@@ -308,6 +322,17 @@ export default function Inicio() {
               <h2 className={h2}>Probemos Arqueo en tu tienda</h2>
               <p className={bajada}>Déjanos tus datos y te ayudamos a dejarlo funcionando en tu negocio.</p>
               <ul className="mt-8 space-y-3 text-[17px]">
+                <li>
+                  <Enlace
+                    evento="WhatsApp"
+                    datos={{ lugar: 'contacto' }}
+                    href={whatsappEquipo('Hola! Quiero saber más de Arqueo para mi tienda.')}
+                    externo
+                    className="inline-flex items-center gap-3 min-h-11 font-semibold text-azul hover:underline"
+                  >
+                    <MessageCircle size={22} aria-hidden /> WhatsApp {CONTACTO.whatsappTexto}
+                  </Enlace>
+                </li>
                 <li>
                   <Enlace evento="Correo" href={`mailto:${CONTACTO.correo}`} className="inline-flex items-center gap-3 min-h-11 font-semibold text-azul hover:underline">
                     <Mail size={22} aria-hidden /> {CONTACTO.correo}

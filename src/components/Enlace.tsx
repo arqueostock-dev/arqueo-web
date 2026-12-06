@@ -7,7 +7,7 @@
 import { track } from '@vercel/analytics'
 import { AnchorHTMLAttributes, ReactNode } from 'react'
 
-export type Evento = 'Empieza gratis' | 'Ya soy cliente' | 'Quiero este plan' | 'Formulario enviado' | 'Instagram' | 'Correo'
+export type Evento = 'Empieza gratis' | 'Ya soy cliente' | 'Quiero este plan' | 'Formulario enviado' | 'Instagram' | 'Correo' | 'WhatsApp'
 
 export function contar(evento: Evento, datos?: Record<string, string>) {
   try {

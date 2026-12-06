@@ -23,7 +23,14 @@ export const CONTACTO = {
   correo: 'arqueostock@gmail.com',
   instagram: 'arqueo_cl', // sin @ · vacío = no se muestra
   ciudad: 'Santiago, Chile',
+  /** WhatsApp de Arqueo (+56 9 6119 7271), el mismo de la app */
+  whatsapp: '56961197271',
+  /** Cómo se muestra el número en la página */
+  whatsappTexto: '+56 9 6119 7271',
 }
+
+/** Link para escribirle al equipo por WhatsApp con un mensaje ya escrito */
+export const whatsappEquipo = (texto: string) => `https://wa.me/${CONTACTO.whatsapp}?text=${encodeURIComponent(texto)}`
 
 // ---------- Interruptores ----------
 /** true = se muestran los precios · false = dice "Consúltanos" (Start siempre dice "Gratis") */
@@ -185,6 +192,7 @@ export const PREGUNTAS = [
   {
     p: '¿Cómo contrato Smart o Master?',
     r: 'Toca "Quiero Smart" o "Quiero Master" en esta página: lo activas en Mercado Pago con tu tarjeta (los primeros 14 días son gratis) y después creas tu cuenta en Arqueo con el mismo correo con el que pagaste. Tu plan se activa solo. Si tienes algún problema, escríbenos por WhatsApp.',
+    whatsapp: 'Hola! Tengo una duda sobre cómo contratar Smart o Master en Arqueo.',
   },
   {
     p: '¿Cómo se paga? ¿Hay contrato?',

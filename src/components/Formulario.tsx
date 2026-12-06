@@ -3,7 +3,7 @@
 // Formulario de contacto → /api/contacto (lo guarda en Supabase y avisa al equipo por correo)
 import { useEffect, useRef, useState } from 'react'
 import { Send } from 'lucide-react'
-import { CONTACTO, PlanId } from '@/contenido'
+import { CONTACTO, PlanId, whatsappEquipo } from '@/contenido'
 import { contar } from './Enlace'
 
 const PLAN_TEXTO: Record<PlanId, string> = { start: 'Start (gratis)', smart: 'Smart', master: 'Master' }
@@ -163,7 +163,16 @@ export default function Formulario() {
       )}
       {estado === 'error' && (
         <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-[16px] text-red-800">
-          No pudimos enviar el formulario. Inténtalo de nuevo o escríbenos a{' '}
+          No pudimos enviar el formulario. Inténtalo de nuevo, escríbenos por{' '}
+          <a
+            href={whatsappEquipo('Hola! Quiero saber más de Arqueo para mi tienda.')}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold underline"
+          >
+            WhatsApp
+          </a>{' '}
+          o a{' '}
           <a href={`mailto:${CONTACTO.correo}`} className="font-semibold underline">
             {CONTACTO.correo}
           </a>
