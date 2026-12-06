@@ -68,21 +68,23 @@ export default function Planes() {
                   Quiero {p.nombre}
                 </Enlace>
               ) : (
+                // Sin cobro en línea: crea su cuenta y parte con 14 días de Master gratis (sin tarjeta)
                 <Enlace
                   evento="Quiero este plan"
-                  datos={{ plan: p.nombre }}
-                  href="#contacto"
-                  onClick={() => elegirPlan(p.id)}
+                  datos={{ plan: p.nombre, lugar: 'registro' }}
+                  href={LINKS.registro}
                   className={(p.destacado ? boton.relleno : boton.borde) + ' w-full'}
                 >
-                  Quiero {p.nombre}
+                  Probar gratis 14 días
                 </Enlace>
               )}
               {p.precio > 0 && (
                 <p className="mt-2 text-center text-[15px] text-texto-2">
                   {LINKS_PAGO[p.id]
                     ? 'Pago automático cada mes con Mercado Pago, sin contrato. Primero crea tu cuenta gratis y paga con ese mismo correo.'
-                    : 'Pago mensual, sin contrato. El mes parte el día que pagas.'}
+                    : PAGOS_EN_LINEA
+                      ? 'Pago mensual, sin contrato. El mes parte el día que pagas.'
+                      : 'Sin tarjeta. Al terminar la prueba eliges tu plan y pagas por mes, sin contrato.'}
                 </p>
               )}
             </div>

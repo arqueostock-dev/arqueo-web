@@ -45,11 +45,11 @@ export const PAGOS_EN_LINEA = false
 /**
  * Links de pago de Mercado Pago (suscripción mensual, uno por plan).
  * Con link: el botón "Quiero Smart/Master" abre Mercado Pago.
- * Vacío: el botón lleva al formulario de contacto.
+ * Vacío: el botón lleva a crear la cuenta en la app (14 días de Master gratis, sin tarjeta).
  */
 export const LINKS_PAGO: Partial<Record<PlanId, string>> = {
-  smart: 'https://mpago.la/27jkQ17', // Smart  · $29.990 al mes
-  master: 'https://mpago.la/2NDQRgi', // Master · $39.990 al mes
+  smart: '', // apagado 6-dic-2026 (antes https://mpago.la/27jkQ17)
+  master: '', // apagado 6-dic-2026 (antes https://mpago.la/2NDQRgi)
 }
 /** Mostrar el testimonio SOLO cuando sea real y con permiso de la tienda */
 export const MOSTRAR_TESTIMONIO = false
@@ -170,7 +170,7 @@ export const NOSOTROS = {
 export const PREGUNTAS = [
   {
     p: '¿De verdad es gratis?',
-    r: 'Start es gratis para siempre y sirve para ordenar tu inventario y registrar tus ventas. Smart y Master los activas con tu tarjeta en Mercado Pago: los primeros 14 días son gratis y, si cancelas antes, no se te cobra nada.',
+    r: 'Sí. Al crear tu cuenta tienes 14 días de Master gratis, con todo incluido y sin tarjeta de crédito. Después contratas el plan que quieras o sigues gratis con Start, que sirve para ordenar tu inventario y registrar tus ventas.',
   },
   {
     p: '¿Necesito saber de computación?',
@@ -191,7 +191,7 @@ export const PREGUNTAS = [
   },
   {
     p: '¿Cómo contrato Smart o Master?',
-    r: 'Toca "Quiero Smart" o "Quiero Master" en esta página: lo activas en Mercado Pago con tu tarjeta (los primeros 14 días son gratis) y después creas tu cuenta en Arqueo con el mismo correo con el que pagaste. Tu plan se activa solo. Si tienes algún problema, escríbenos por WhatsApp.',
+    r: 'Crea tu cuenta gratis: tienes 14 días de Master sin tarjeta. Cuando quieras contratar, escríbenos por WhatsApp o en el formulario de esta página y activamos tu plan.',
     whatsapp: 'Hola! Tengo una duda sobre cómo contratar Smart o Master en Arqueo.',
   },
   {

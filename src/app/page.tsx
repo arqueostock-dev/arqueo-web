@@ -95,7 +95,7 @@ export default function Inicio() {
                 </a>
               </div>
               <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-[16px] font-medium text-texto">
-                {['Start gratis para siempre', 'Smart y Master: 14 días gratis', 'Funciona en el celular'].map((t) => (
+                {['14 días de Master gratis', 'Sin tarjeta de crédito', 'Funciona en el celular'].map((t) => (
                   <li key={t} className="flex items-center gap-2">
                     <span className="w-2 h-2 rounded-full bg-terracota" aria-hidden /> {t}
                   </li>
@@ -224,7 +224,7 @@ export default function Inicio() {
         <section id="planes" className={`${seccion} bg-crema`}>
           <div className={ancho}>
             <h2 className={h2}>Empieza gratis. Crece cuando quieras.</h2>
-            <p className={bajada}>Start es gratis para siempre. Smart y Master se activan con tu tarjeta en Mercado Pago y los primeros 14 días son gratis: si cancelas antes, no se te cobra nada.</p>
+            <p className={bajada}>Al crear tu cuenta tienes 14 días de Master gratis, con todo incluido y sin tarjeta. Después eliges: contratas un plan o sigues gratis con Start.</p>
             <div className="mt-12">
               <Planes />
             </div>
@@ -237,7 +237,7 @@ export default function Inicio() {
                   <a href="#contacto" className="font-semibold text-azul underline underline-offset-4">
                     escríbenos
                   </a>
-                  . Te mandamos el link de pago y activamos tu plan.
+                  . Te contamos cómo pagar y activamos tu plan.
                 </>
               )}{' '}
               Se paga por mes: el mes parte el día en que pagas y te avisamos 3 días antes de que se acabe. Si no renuevas, pasas a Start (gratis)
