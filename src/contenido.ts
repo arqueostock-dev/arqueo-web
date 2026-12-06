@@ -101,7 +101,7 @@ export const PLANES: Plan[] = [
   {
     id: 'master',
     nombre: 'Master',
-    precio: 39990,
+    precio: 34990,
     lema: 'Tu asesor de negocio',
     destacado: true,
     incluye: [
