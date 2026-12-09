@@ -12,18 +12,18 @@ import type { ReactNode } from 'react'
 export const VERSION_TERMINOS = '2026-12-09'
 export const FECHA_TERMINOS = '9 de diciembre de 2026'
 
-// ---- Datos de la empresa (completar) ----
+// ---- Datos de la empresa ----
+// Vacíos mientras se hace el inicio de actividades: la página dice "en trámite".
+// Apenas estén, se completan aquí (en las DOS webs) y se sube VERSION_TERMINOS.
 const EMPRESA = {
-  razonSocial: '[RAZÓN SOCIAL]',
-  rut: '[RUT]',
-  domicilio: '[DOMICILIO]',
+  razonSocial: '',
+  rut: '',
+  domicilio: 'Santiago',
   ciudadTribunales: 'Santiago',
 }
 
 type Producto = 'stock' | 'servicio'
 
-const Falta = ({ children }: { children: ReactNode }) => <mark className="bg-amber-100 rounded px-1">{children}</mark>
-const dato = (t: string) => (t.startsWith('[') ? <Falta>{t}</Falta> : t)
 
 function S({ n, titulo, children }: { n: number; titulo: string; children: ReactNode }) {
   return (
@@ -56,8 +56,11 @@ export default function Terminos({ producto, correo, whatsapp }: { producto: Pro
 
       <S n={1} titulo="Quiénes somos">
         <p>
-          {nombre} es un servicio de {dato(EMPRESA.razonSocial)}, RUT {dato(EMPRESA.rut)}, con domicilio en {dato(EMPRESA.domicilio)}, Chile
-          (en adelante, «Arqueo», «nosotros»). Puedes escribirnos a <b>{correo}</b> o por WhatsApp al <b>{whatsapp}</b>.
+          {nombre} es un servicio de{' '}
+          {EMPRESA.razonSocial && EMPRESA.rut
+            ? `${EMPRESA.razonSocial}, RUT ${EMPRESA.rut}`
+            : 'Arqueo (razón social y RUT en trámite; se publicarán en esta página apenas estén)'}
+          , con domicilio en {EMPRESA.domicilio}, Chile (en adelante, «Arqueo», «nosotros»). Puedes escribirnos a <b>{correo}</b> o por WhatsApp al <b>{whatsapp}</b>.
         </p>
         <p>
           Cuando decimos «tú» o «el cliente» hablamos de la persona o empresa que crea la cuenta y usa {nombre} para su negocio.
