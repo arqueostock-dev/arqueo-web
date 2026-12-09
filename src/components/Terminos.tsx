@@ -13,12 +13,12 @@ export const VERSION_TERMINOS = '2026-12-09'
 export const FECHA_TERMINOS = '9 de diciembre de 2026'
 
 // ---- Datos de la empresa ----
-// Vacíos mientras se hace el inicio de actividades: la página dice "en trámite".
+// Si quedan vacíos, la página dice "en trámite".
 // Apenas estén, se completan aquí (en las DOS webs) y se sube VERSION_TERMINOS.
 const EMPRESA = {
-  razonSocial: '',
-  rut: '',
-  domicilio: 'Santiago',
+  razonSocial: 'Inventa Tech SpA',
+  rut: '78.572.645-6',
+  domicilio: 'Paseo Colina Sur 14000, Colina, Región Metropolitana',
   ciudadTribunales: 'Santiago',
 }
 
