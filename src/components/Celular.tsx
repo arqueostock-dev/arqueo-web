@@ -6,7 +6,7 @@ export default function Celular() {
   return (
     <div
       role="img"
-      aria-label="Ejemplo en un celular: escribes 'Vendí 2 aros de $5.000 y una billetera de cuero de $18.000', Arqueo arma la venta por $28.000, eliges Débito y queda registrada con el stock actualizado."
+      aria-label="Ejemplo en un celular: escribes 'Vendí 2 aros de $5.000 y una billetera de cuero de $18.000', Arqueo arma la venta por $28.000, eliges Tarjeta y queda registrada con el stock actualizado."
       className="relative mx-auto w-[300px] sm:w-[320px] rounded-[44px] bg-azul p-3 shadow-2xl shadow-azul/25"
     >
       <div aria-hidden className="rounded-[34px] bg-crema overflow-hidden">
@@ -45,11 +45,11 @@ export default function Celular() {
 
           {/* Medios de pago */}
           <div className="aparece aparece-3 grid grid-cols-2 gap-1.5 max-w-[92%]">
-            {['Efectivo', 'Débito', 'Crédito', 'Transferencia'].map((m) => (
+            {['Efectivo', 'Tarjeta', 'Transferencia'].map((m) => (
               <span
                 key={m}
                 className={`text-center rounded-xl py-2 text-[13px] font-semibold ${
-                  m === 'Débito' ? 'bg-azul text-white' : 'bg-white border border-borde text-azul'
+                  m === 'Tarjeta' ? 'bg-azul text-white' : 'bg-white border border-borde text-azul'
                 }`}
               >
                 {m}

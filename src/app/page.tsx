@@ -42,7 +42,7 @@ const FUNCIONES = [
   { Icono: MessageSquareText, t: 'Registra con un mensaje', d: 'Escribe, dicta o manda una foto. Un mensaje es una venta completa.' },
   { Icono: Boxes, t: 'Inventario en tienda y bodega', d: 'Ve y ajusta tu stock, pasa productos entre tienda y bodega y filtra por categoría.' },
   { Icono: ReceiptText, t: 'Compras y gastos', d: 'Mercadería, insumos, arriendo o sueldos, en el mismo lugar.' },
-  { Icono: Wallet, t: 'Caja del día', d: 'Tus movimientos separados en efectivo, débito, crédito y transferencia.' },
+  { Icono: Wallet, t: 'Caja del día', d: 'Tus movimientos separados en efectivo, tarjeta y transferencia.' },
   { Icono: CalendarRange, t: 'Tu mes en simple', d: 'Qué vendiste más, cuánto entró y cómo crecen tus ventas.' },
   { Icono: Lightbulb, t: 'Un asesor para tu negocio', d: 'Pide un análisis con recomendaciones para vender más (plan Master).' },
 ]

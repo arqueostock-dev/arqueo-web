@@ -92,7 +92,7 @@ export const PLANES: Plan[] = [
       'Todo lo de Start',
       'Registra ventas, compras e inventario con un mensaje: escribe, dicta o manda una foto',
       'Pasa tu cuaderno a la app con una foto',
-      'Caja separada por efectivo, débito, crédito y transferencia',
+      'Caja separada por efectivo, tarjeta y transferencia',
       'Tu resumen del mes: lo vendido, lo que entró y tus 5 productos estrella',
       'Gráfico de crecimiento de tus ventas',
       'Hasta 2 vendedores',
