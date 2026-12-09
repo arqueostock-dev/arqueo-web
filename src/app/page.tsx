@@ -383,6 +383,7 @@ export default function Inicio() {
               <li><a href="#planes" className="inline-block py-2.5 hover:underline">Planes</a></li>
               <li><a href="#contacto" className="inline-block py-2.5 hover:underline">Contacto</a></li>
               <li><Link href="/privacidad" className="inline-block py-2.5 hover:underline">Privacidad</Link></li>
+              <li><Link href="/terminos" className="inline-block py-2.5 hover:underline">Términos</Link></li>
             </ul>
           </nav>
         </div>
